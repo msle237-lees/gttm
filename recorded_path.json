@@ -1,0 +1,18 @@
+[
+  {
+    "step": 1,
+    "tag": "input",
+    "id": "lgPassword",
+    "classes": "lgPassword",
+    "name": "UserPWD",
+    "type": "password",
+    "placeholder": null,
+    "href": null,
+    "text": "",
+    "outerHTML": "<input id=\"lgPassword\" class=\"lgPassword\" type=\"password\" name=\"UserPWD\" size=\"21\">",
+    "selector": "#lgPassword",
+    "url": "https://www.bentwatergolf.com/public/member-login",
+    "x": 363,
+    "y": 340
+  }
+]
